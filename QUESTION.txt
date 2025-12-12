@@ -1,0 +1,87 @@
+Logistic Regression Binary Classifier Implementation :
+You are working as a machine learning engineer for a healthcare analytics company. Your task is to implement logistic regression from scratch to predict patient risk of developing diabetes based on clinical measurements.
+
+Dataset: diabetes_risk.csv
+
+The dataset contains 400 patient records with:
+
+glucose_level: Blood glucose concentration (numeric)
+bmi: Body Mass Index (numeric)
+age: Patient age in years (numeric)
+diabetes_risk: Risk classification (0 = Low Risk, 1 = High Risk) (binary)
+
+Task Requirements:
+    
+1. Data Preparation :
+Load dataset and display information
+Check class distribution
+Split into 75 percent training and 25 percent testing (random_state = 42)
+Display shapes of train and test sets
+
+2. Implement Core Functions :
+Implement sigmoid activation function
+Implement binary cross entropy loss function
+Implement gradient computation for weights and bias
+Initialize weights as zeros (shape: 3 x 1) and bias as 0
+Set learning_rate = 0.01 and epochs = 100
+
+3. Training Loop Implementation :
+Implement complete training loop with:
+Forward propagation
+Loss calculation
+Gradient computation
+Parameter updates
+Track loss history across all epochs
+Display final learned parameters (rounded to 4 decimals)
+
+4. Evaluation and Threshold Analysis :
+Generate probability predictions on test set
+Calculate accuracy with default threshold 0.5
+Test three thresholds: 0.3, 0.5, 0.7
+For each threshold calculate: accuracy, precision, recall
+Create table comparing all three thresholds
+Recommend optimal threshold with justification
+
+    
+Expected Output:
+Dataset Information:
+Shape: (400, 4)
+Class distribution: [counts]
+
+Data Split:
+Train shapes: (300, 3), (300,)
+Test shapes: (100, 3), (100,)
+
+Initialization:
+Weights shape: (3, 1)
+Bias: 0
+Learning rate: 0.01
+Epochs: 100
+
+Training Complete:
+Final Weights: [[X.XXXX], [X.XXXX], [X.XXXX]]
+Final Bias: X.XXXX
+Final Loss: X.XXXX
+
+Threshold Analysis:
+Threshold | Accuracy | Precision | Recall
+0.3       | X.XXXX   | X.XXXX    | X.XXXX
+0.5       | X.XXXX   | X.XXXX    | X.XXXX
+0.7       | X.XXXX   | X.XXXX    | X.XXXX
+
+Recommended Threshold: X.X
+Justification: [Explain based on metrics]
+
+[Loss Curve Visualisation]
+
+Implementation Requirements:
+Implement sigmoid, binary cross entropy, and gradients from scratch
+Use vectorized numpy operations
+Calculate all metrics manually or using sklearn.metrics only
+Do not use sklearn.linear_model.LogisticRegression
+
+Allowed Libraries:
+pandas, numpy
+matplotlib.pyplot
+sklearn.model_selection (train_test_split only)
+sklearn.metrics (for precision and recall calculation only)
